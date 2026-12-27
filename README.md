@@ -6,6 +6,7 @@
 📍 Berlin, Germany · 💼 10+ years in enterprise integration · 🏅 9 certifications
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maha-bhushan)
+[![Portfolio](https://img.shields.io/badge/🌐_My_Portfolio-Visit_Website-00C7B7?style=for-the-badge)](https://bhushan-mahajan94.github.io/)
 [![Email](https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhu.maha.ger@gmail.com)
 
 </div>
