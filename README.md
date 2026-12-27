@@ -1,7 +1,3 @@
-from pathlib import Path
-p=Path('/mnt/data/README.md')
-p.write_text('''<div align="center">
-
 # 👋 Hi, I’m Bhushan Mahajan
 ### Integration Manager · MuleSoft Integration Architect · Enterprise Integration Specialist
 
@@ -116,7 +112,3 @@ Recognition includes **Prime Player & Innovation Award**, **Rising Star Award**,
 Interested in API architecture, enterprise integration, or intelligent automation? Reach out on [LinkedIn](https://www.linkedin.com/in/maha-bhushan) or [email](mailto:bhu.maha.ger@gmail.com).
 
 *Build reliable integrations. Keep learning. Share knowledge.*
-
-</div>
-''',encoding='utf-8')
-print(p, p.stat().st_size)
